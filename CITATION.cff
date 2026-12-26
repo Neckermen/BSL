@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this project and include the version (for example, BSL5) and the exact commit you used."
+title: "BSL"
+type: software
+authors:
+  - name: Neckermen
+    website: "https://github.com/Neckermen"
+repository-code: "https://github.com/Neckermen/BSL"
+keywords:
+  - lossless compression
+  - context mixing
+  - arithmetic coding

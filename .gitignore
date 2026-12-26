@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+target/
+*.bsl
+*.bsl3
+*.bsl5
+*.bsa2
+*.bsa3
+benchmark.json
